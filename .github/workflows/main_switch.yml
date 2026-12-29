@@ -14,7 +14,7 @@ env:
   # How many days of timestamped archives to keep under archives/
   # (and archives/channels/). Older archived versions are deleted
   # by the "Prune old archives" step on every run.
-  MAX_RETENTION_DAYS: '30'
+  MAX_RETENTION_DAYS: '2'
 
 jobs:
   run_python_and_push:
